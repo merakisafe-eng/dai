@@ -1,0 +1,57 @@
+DEBUG - 2026-09-24 08:25:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 08:25:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-09-24 08:25:27 --> CSRF token verified.
+DEBUG - 2026-09-24 08:25:28 --> CONTADOR FINAL: Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-09-24 08:25:28 --> INTENTOS ACTUALES: 0 de 3 permitidos
+DEBUG - 2026-09-24 08:25:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 08:25:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 08:25:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 08:26:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 08:27:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 16:57:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 16:57:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-09-24 16:57:29 --> CSRF token verified.
+DEBUG - 2026-09-24 16:57:30 --> CONTADOR FINAL: Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-09-24 16:57:30 --> INTENTOS ACTUALES: 0 de 3 permitidos
+DEBUG - 2026-09-24 16:57:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 16:57:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 16:57:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 16:58:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 16:58:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-09-24 16:58:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-09-24 16:58:25 --> CSRF token verified.
+DEBUG - 2026-09-24 16:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-09-24 16:58:25 --> TypeError: CodeIgniter\Database\BaseBuilder::setBind(): Argument #1 ($key) must be of type string, int given, called in C:\xampp\htdocs\dai\system\Database\BaseBuilder.php on line 1573
+[Method: POST, Route: denuncias/guardar-asignacion/1]
+in SYSTEMPATH\Database\BaseBuilder.php on line 3526.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1573): CodeIgniter\Database\BaseBuilder->setBind(0, '2026-09-24 16:58:25', true)
+ 2 SYSTEMPATH\Model.php(328): CodeIgniter\Database\BaseBuilder->set([...], '2026-09-24 16:58:25', true)
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Models\DenunciaHistorialModel.php(22): CodeIgniter\Model->insert([...])
+ 6 APPPATH\Models\DenunciaModel.php(228): App\Models\DenunciaHistorialModel->registrarCambio('1', 'abierta', 'asignada', 'Asignada al investigador ID: 5')
+ 7 APPPATH\Controllers\Denuncias.php(447): App\Models\DenunciaModel->asignarInvestigador('1', '5')
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Denuncias->guardarAsignacion('1')
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Denuncias))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2026-09-24 16:58:25 --> CSRF token verified.
+DEBUG - 2026-09-24 16:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-09-24 16:58:25 --> TypeError: CodeIgniter\Database\BaseBuilder::setBind(): Argument #1 ($key) must be of type string, int given, called in C:\xampp\htdocs\dai\system\Database\BaseBuilder.php on line 1573
+[Method: POST, Route: denuncias/guardar-asignacion/1]
+in SYSTEMPATH\Database\BaseBuilder.php on line 3526.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1573): CodeIgniter\Database\BaseBuilder->setBind(0, '2026-09-24 16:58:25', true)
+ 2 SYSTEMPATH\Model.php(328): CodeIgniter\Database\BaseBuilder->set([...], '2026-09-24 16:58:25', true)
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Models\DenunciaHistorialModel.php(22): CodeIgniter\Model->insert([...])
+ 6 APPPATH\Models\DenunciaModel.php(228): App\Models\DenunciaHistorialModel->registrarCambio('1', 'abierta', 'asignada', 'Asignada al investigador ID: 5')
+ 7 APPPATH\Controllers\Denuncias.php(447): App\Models\DenunciaModel->asignarInvestigador('1', '5')
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Denuncias->guardarAsignacion('1')
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Denuncias))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,9 @@
+# C:\xampp\htdocs\dai\public\.htaccess
+
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L]
+
+# Si no funciona, prueba con esta línea en lugar de la anterior:
+# RewriteRule ^(.*)$ index.php?/$1 [L,QSA]

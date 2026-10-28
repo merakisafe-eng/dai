@@ -1,0 +1,600 @@
+DEBUG - 2026-08-18 15:41:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 15:42:46 --> CSRF token verified.
+CRITICAL - 2026-08-18 15:42:47 --> TypeError: CodeIgniter\Database\BaseBuilder::setBind(): Argument #1 ($key) must be of type string, int given, called in C:\xampp\htdocs\dai\system\Database\BaseBuilder.php on line 1573
+[Method: POST, Route: auth/procesar-login]
+in SYSTEMPATH\Database\BaseBuilder.php on line 3526.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1573): CodeIgniter\Database\BaseBuilder->setBind(0, '2026-08-18 15:42:47', true)
+ 2 SYSTEMPATH\Model.php(328): CodeIgniter\Database\BaseBuilder->set([...], '2026-08-18 15:42:47', true)
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Models\LoginIntentoModel.php(17): CodeIgniter\Model->insert([...])
+ 6 APPPATH\Controllers\Auth.php(76): App\Models\LoginIntentoModel->registrarIntento('::1', 'admin')
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-18 15:42:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 15:42:59 --> CSRF token verified.
+ERROR - 2026-08-18 15:42:59 --> Duplicate entry '' for key 'unique_session'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1, \'2026-08-18 15:42:59\', \'2026-08-18 15:42:59\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1, \'2026-08-18 15:42:59\', \'2026-08-18 15:42:59\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1, \'2026-08-18 15:42:59\', \'2026-08-18 15:42:59\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2343): CodeIgniter\Database\BaseConnection->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (:usuario_id.2:, :session_id:, :ip:, :user_agent:, :activa.2:, :fecha_inicio:, :ultima_actividad:)', [...], false)
+ 5 SYSTEMPATH\Model.php(357): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Models\SesionActivaModel.php(38): CodeIgniter\Model->insert([...])
+ 9 APPPATH\Controllers\Auth.php(144): App\Models\SesionActivaModel->registrarSesion('1', '', '::1', Object(CodeIgniter\HTTP\UserAgent))
+10 APPPATH\Controllers\Auth.php(131): App\Controllers\Auth->loginExitoso([...])
+11 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+12 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+13 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-08-18 15:42:59 --> Error al registrar sesión activa: Duplicate entry '' for key 'unique_session'
+DEBUG - 2026-08-18 15:42:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:42:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:47:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:47:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:47:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:47:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:47:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:47:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:47:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 15:47:56 --> CSRF token verified.
+DEBUG - 2026-08-18 15:47:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:47:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:47:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:48:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:48:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:48:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:48:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:48:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:48:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:48:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:48:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:48:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:48:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:54:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:54:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:54:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:55:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:55:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:55:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 15:55:59 --> CSRF token verified.
+DEBUG - 2026-08-18 15:55:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:55:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:56:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:56:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:57:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:57:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:57:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:57:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:57:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:57:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:57:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 15:57:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:00:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:00:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:00:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:00:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:00:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:00:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:01:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:01:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:01:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:01:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:01:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:01:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-08-18 16:01:50 --> ErrorException: unlink(C:\xampp\htdocs\dai\writable\debugbar/debugbar_1787068613.387449.json): No such file or directory
+[Method: GET, Route: /]
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 82.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'unlink(C:\\xampp\\htdocs\\dai\\writable\\debugbar/debugbar_1787068613.387449.json): No such file or directory', 'C:\\xampp\\htdocs\\dai\\system\\Debug\\Toolbar\\Collectors\\History.php', 82)
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(82): unlink('C:\\xampp\\htdocs\\dai\\writable\\debugbar/debugbar_1787068613.387449.json')
+ 3 SYSTEMPATH\Debug\Toolbar.php(515): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles('1787068909.610023', 20)
+ 4 SYSTEMPATH\Debug\Toolbar.php(494): CodeIgniter\Debug\Toolbar->format([...], 'html')
+ 5 APPPATH\Config\Events.php(49): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(152): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(348): CodeIgniter\Events\Events::trigger('pre_system')
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-18 16:02:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:02:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:02:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:03:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:05:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:05:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:05:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:05:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:05:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:09:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:11:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:11:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:11:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:12:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-08-18 16:12:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "roles/editar.php"
+[Method: GET, Route: roles/editar/2]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('roles/editar.php')
+ 2 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('roles/editar', [], true)
+ 3 APPPATH\Controllers\Roles.php(52): view('roles/editar', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Roles->editar('2')
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Roles))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-18 16:12:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:12:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 16:12:26 --> CSRF token verified.
+DEBUG - 2026-08-18 16:12:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:12:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 16:12:31 --> CSRF token verified.
+DEBUG - 2026-08-18 16:12:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:12:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:12:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:12:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 16:12:36 --> CSRF token verified.
+DEBUG - 2026-08-18 16:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:12:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:12:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:13:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:13:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 16:13:41 --> CSRF token verified.
+DEBUG - 2026-08-18 16:13:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:13:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:15:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:39:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:39:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 16:39:25 --> CSRF token verified.
+DEBUG - 2026-08-18 16:39:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:39:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:39:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:39:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 16:39:44 --> CSRF token verified.
+DEBUG - 2026-08-18 16:39:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:39:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:39:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:39:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:47:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:48:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 16:48:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:15:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:15:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:15:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:16:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:16:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:16:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:16:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:17:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:18:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:18:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:18:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:18:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:18:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:18:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:18:58 --> CSRF token verified.
+ERROR - 2026-08-18 17:18:58 --> Duplicate entry '' for key 'unique_session'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1, \'2026-08-18 17:18:58\', \'2026-08-18 17:18:58\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1, \'2026-08-18 17:18:58\', \'2026-08-18 17:18:58\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1, \'2026-08-18 17:18:58\', \'2026-08-18 17:18:58\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2343): CodeIgniter\Database\BaseConnection->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (:usuario_id.2:, :session_id:, :ip:, :user_agent:, :activa.2:, :fecha_inicio:, :ultima_actividad:)', [...], false)
+ 5 SYSTEMPATH\Model.php(357): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Models\SesionActivaModel.php(38): CodeIgniter\Model->insert([...])
+ 9 APPPATH\Controllers\Auth.php(144): App\Models\SesionActivaModel->registrarSesion('1', '', '::1', Object(CodeIgniter\HTTP\UserAgent))
+10 APPPATH\Controllers\Auth.php(131): App\Controllers\Auth->loginExitoso([...])
+11 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+12 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+13 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-08-18 17:18:58 --> Error al registrar sesión activa: Duplicate entry '' for key 'unique_session'
+DEBUG - 2026-08-18 17:18:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:18:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:19:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:19:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:19:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:19:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:19:53 --> CSRF token verified.
+ERROR - 2026-08-18 17:19:53 --> Duplicate entry '' for key 'unique_session'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1, \'2026-08-18 17:19:53\', \'2026-08-18 17:19:53\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1, \'2026-08-18 17:19:53\', \'2026-08-18 17:19:53\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1, \'2026-08-18 17:19:53\', \'2026-08-18 17:19:53\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2343): CodeIgniter\Database\BaseConnection->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`, `fecha_inicio`, `ultima_actividad`) VALUES (:usuario_id.2:, :session_id:, :ip:, :user_agent:, :activa.2:, :fecha_inicio:, :ultima_actividad:)', [...], false)
+ 5 SYSTEMPATH\Model.php(357): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Models\SesionActivaModel.php(38): CodeIgniter\Model->insert([...])
+ 9 APPPATH\Controllers\Auth.php(144): App\Models\SesionActivaModel->registrarSesion('1', '', '::1', Object(CodeIgniter\HTTP\UserAgent))
+10 APPPATH\Controllers\Auth.php(131): App\Controllers\Auth->loginExitoso([...])
+11 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+12 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+13 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-08-18 17:19:53 --> Error al registrar sesión activa: Duplicate entry '' for key 'unique_session'
+DEBUG - 2026-08-18 17:19:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:19:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:20:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:20:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:20:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:26:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:26:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:26:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:26:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:26:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:29:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:29:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:33:16 --> CSRF token verified.
+CRITICAL - 2026-08-18 17:33:16 --> TypeError: CodeIgniter\Database\BaseBuilder::setBind(): Argument #1 ($key) must be of type string, int given, called in C:\xampp\htdocs\dai\system\Database\BaseBuilder.php on line 1573
+[Method: POST, Route: auth/procesar-login]
+in SYSTEMPATH\Database\BaseBuilder.php on line 3526.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1573): CodeIgniter\Database\BaseBuilder->setBind(0, '2026-08-18 17:33:16', true)
+ 2 SYSTEMPATH\Model.php(328): CodeIgniter\Database\BaseBuilder->set([...], '2026-08-18 17:33:16', true)
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Models\LoginIntentoModel.php(17): CodeIgniter\Model->insert([...])
+ 6 APPPATH\Controllers\Auth.php(76): App\Models\LoginIntentoModel->registrarIntento('::1', 'admin')
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2026-08-18 17:41:28 --> CSRF token verified.
+CRITICAL - 2026-08-18 17:41:28 --> TypeError: CodeIgniter\Database\BaseBuilder::setBind(): Argument #1 ($key) must be of type string, int given, called in C:\xampp\htdocs\dai\system\Database\BaseBuilder.php on line 1573
+[Method: POST, Route: auth/procesar-login]
+in SYSTEMPATH\Database\BaseBuilder.php on line 3526.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1573): CodeIgniter\Database\BaseBuilder->setBind(0, '2026-08-18 17:41:28', true)
+ 2 SYSTEMPATH\Model.php(328): CodeIgniter\Database\BaseBuilder->set([...], '2026-08-18 17:41:28', true)
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Models\LoginIntentoModel.php(18): CodeIgniter\Model->insert([...])
+ 6 APPPATH\Controllers\Auth.php(79): App\Models\LoginIntentoModel->registrarIntento('::1', 'admin')
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-18 17:41:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:41:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:41:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:41:35 --> CSRF token verified.
+CRITICAL - 2026-08-18 17:41:35 --> TypeError: CodeIgniter\Database\BaseBuilder::setBind(): Argument #1 ($key) must be of type string, int given, called in C:\xampp\htdocs\dai\system\Database\BaseBuilder.php on line 1573
+[Method: POST, Route: auth/procesar-login]
+in SYSTEMPATH\Database\BaseBuilder.php on line 3526.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1573): CodeIgniter\Database\BaseBuilder->setBind(0, '2026-08-18 17:41:35', true)
+ 2 SYSTEMPATH\Model.php(328): CodeIgniter\Database\BaseBuilder->set([...], '2026-08-18 17:41:35', true)
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Models\LoginIntentoModel.php(18): CodeIgniter\Model->insert([...])
+ 6 APPPATH\Controllers\Auth.php(79): App\Models\LoginIntentoModel->registrarIntento('::1', 'admin')
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-18 17:42:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:42:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:42:23 --> CSRF token verified.
+CRITICAL - 2026-08-18 17:42:23 --> TypeError: CodeIgniter\Database\BaseBuilder::setBind(): Argument #1 ($key) must be of type string, int given, called in C:\xampp\htdocs\dai\system\Database\BaseBuilder.php on line 1573
+[Method: POST, Route: auth/procesar-login]
+in SYSTEMPATH\Database\BaseBuilder.php on line 3526.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1573): CodeIgniter\Database\BaseBuilder->setBind(0, '2026-08-18 17:42:23', true)
+ 2 SYSTEMPATH\Model.php(328): CodeIgniter\Database\BaseBuilder->set([...], '2026-08-18 17:42:23', true)
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Models\LoginIntentoModel.php(18): CodeIgniter\Model->insert([...])
+ 6 APPPATH\Controllers\Auth.php(79): App\Models\LoginIntentoModel->registrarIntento('::1', 'admin')
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-18 17:44:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:44:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:44:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:44:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:44:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:44:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:44:33 --> CSRF token verified.
+DEBUG - 2026-08-18 17:44:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:44:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:44:39 --> CSRF token verified.
+DEBUG - 2026-08-18 17:44:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:44:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:44:45 --> CSRF token verified.
+DEBUG - 2026-08-18 17:44:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:44:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:44:50 --> CSRF token verified.
+DEBUG - 2026-08-18 17:44:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:44:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:44:55 --> CSRF token verified.
+DEBUG - 2026-08-18 17:44:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:44:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:45:03 --> CSRF token verified.
+DEBUG - 2026-08-18 17:45:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:45:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:45:19 --> CSRF token verified.
+ERROR - 2026-08-18 17:45:20 --> Duplicate entry '' for key 'unique_session'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2343): CodeIgniter\Database\BaseConnection->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (:usuario_id:, :session_id:, :ip:, :user_agent:, :activa:)', [...], false)
+ 5 APPPATH\Models\SesionActivaModel.php(46): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Auth.php(134): App\Models\SesionActivaModel->registrarSesion('1', '', '::1', Object(CodeIgniter\HTTP\UserAgent))
+ 7 APPPATH\Controllers\Auth.php(123): App\Controllers\Auth->loginExitoso([...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-08-18 17:45:20 --> Error al registrar sesión activa: Duplicate entry '' for key 'unique_session'
+DEBUG - 2026-08-18 17:45:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:45:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:45:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:45:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:45:27 --> CSRF token verified.
+DEBUG - 2026-08-18 17:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:45:32 --> CSRF token verified.
+DEBUG - 2026-08-18 17:45:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:45:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:46:37 --> CSRF token verified.
+ERROR - 2026-08-18 17:46:37 --> Duplicate entry '' for key 'unique_session'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2343): CodeIgniter\Database\BaseConnection->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (:usuario_id:, :session_id:, :ip:, :user_agent:, :activa:)', [...], false)
+ 5 APPPATH\Models\SesionActivaModel.php(46): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Auth.php(134): App\Models\SesionActivaModel->registrarSesion('1', '', '::1', Object(CodeIgniter\HTTP\UserAgent))
+ 7 APPPATH\Controllers\Auth.php(123): App\Controllers\Auth->loginExitoso([...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-08-18 17:46:37 --> Error al registrar sesión activa: Duplicate entry '' for key 'unique_session'
+DEBUG - 2026-08-18 17:46:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:46:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:46:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:48:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:49:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:51:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:51:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:51:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:51:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:51:36 --> CSRF token verified.
+DEBUG - 2026-08-18 17:51:36 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:51:36 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 17:51:36 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:51:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:51:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:51:40 --> CSRF token verified.
+DEBUG - 2026-08-18 17:51:40 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:51:41 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 17:51:41 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:51:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:51:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:51:44 --> CSRF token verified.
+DEBUG - 2026-08-18 17:51:44 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:51:45 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 17:51:45 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:51:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:51:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:51:48 --> CSRF token verified.
+DEBUG - 2026-08-18 17:51:48 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:51:48 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 17:51:48 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:51:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:51:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:51:52 --> CSRF token verified.
+DEBUG - 2026-08-18 17:51:52 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:51:52 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 17:51:52 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:51:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:51:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:52:02 --> CSRF token verified.
+DEBUG - 2026-08-18 17:52:02 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:52:02 --> Intentos limpiados para admin desde ::1
+ERROR - 2026-08-18 17:52:02 --> Duplicate entry '' for key 'unique_session'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (\'1\', \'\', \'::1\', \'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0\', 1)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2343): CodeIgniter\Database\BaseConnection->query('INSERT INTO `sesiones_activas` (`usuario_id`, `session_id`, `ip`, `user_agent`, `activa`) VALUES (:usuario_id:, :session_id:, :ip:, :user_agent:, :activa:)', [...], false)
+ 5 APPPATH\Models\SesionActivaModel.php(46): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Auth.php(136): App\Models\SesionActivaModel->registrarSesion('1', '', '::1', Object(CodeIgniter\HTTP\UserAgent))
+ 7 APPPATH\Controllers\Auth.php(125): App\Controllers\Auth->loginExitoso([...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->procesarLogin()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-08-18 17:52:02 --> Error al registrar sesión activa: Duplicate entry '' for key 'unique_session'
+DEBUG - 2026-08-18 17:52:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:52:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:52:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:52:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:52:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 17:52:28 --> CSRF token verified.
+DEBUG - 2026-08-18 17:52:28 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:52:28 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 17:52:28 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 17:52:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:52:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:56:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:57:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 17:58:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 18:00:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 18:01:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 18:01:15 --> CSRF token verified.
+DEBUG - 2026-08-18 18:01:15 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:01:15 --> Intentos para admin desde ::1: 0 de 3 permitidos
+DEBUG - 2026-08-18 18:01:15 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 18:01:15 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:01:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 18:01:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 18:01:21 --> CSRF token verified.
+DEBUG - 2026-08-18 18:01:21 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:01:21 --> Intentos para admin desde ::1: 0 de 3 permitidos
+DEBUG - 2026-08-18 18:01:21 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 18:01:21 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:01:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 18:01:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 18:01:25 --> CSRF token verified.
+DEBUG - 2026-08-18 18:01:25 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:01:25 --> Intentos para admin desde ::1: 0 de 3 permitidos
+DEBUG - 2026-08-18 18:01:25 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 18:01:25 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:01:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 18:01:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 18:01:30 --> CSRF token verified.
+DEBUG - 2026-08-18 18:01:30 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:01:30 --> Intentos para admin desde ::1: 0 de 3 permitidos
+DEBUG - 2026-08-18 18:01:30 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 18:01:30 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:01:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 18:01:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 18:02:11 --> CSRF token verified.
+DEBUG - 2026-08-18 18:02:11 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:02:11 --> Intentos para admin desde ::1: 0 de 3 permitidos
+DEBUG - 2026-08-18 18:02:11 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 18:02:11 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 18:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 18:02:21 --> CSRF token verified.
+DEBUG - 2026-08-18 18:02:21 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:02:21 --> Intentos para admin desde ::1: 0 de 3 permitidos
+DEBUG - 2026-08-18 18:02:21 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 18:02:21 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:02:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 18:02:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 18:02:32 --> CSRF token verified.
+DEBUG - 2026-08-18 18:02:32 --> Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 18:02:32 --> Intentos para admin desde ::1: 0 de 3 permitidos
+DEBUG - 2026-08-18 18:02:32 --> Intentos limpiados para admin desde ::1
+DEBUG - 2026-08-18 18:02:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 18:02:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 18:02:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:07:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:08:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:14:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:15:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:16:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:16:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 19:16:39 --> CSRF token verified.
+DEBUG - 2026-08-18 19:16:39 --> CONTADOR: Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:16:39 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 19:16:39 --> CONTADOR: Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:16:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:16:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 19:16:44 --> CSRF token verified.
+DEBUG - 2026-08-18 19:16:44 --> CONTADOR: Intentos para adminqq desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:16:44 --> Intento registrado: {"ip":"::1","username":"adminqq","usuario_id":null}
+DEBUG - 2026-08-18 19:16:44 --> CONTADOR: Intentos para adminqq desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:16:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:16:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 19:16:47 --> CSRF token verified.
+DEBUG - 2026-08-18 19:16:47 --> CONTADOR: Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:16:48 --> Intento registrado: {"ip":"::1","username":"admin","usuario_id":null}
+DEBUG - 2026-08-18 19:16:48 --> CONTADOR: Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:16:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:16:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 19:17:07 --> CSRF token verified.
+DEBUG - 2026-08-18 19:17:07 --> CONTADOR: Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:17:07 --> Intentos limpiados para admin desde ::1
+DEBUG - 2026-08-18 19:17:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:17:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:22:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:22:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:24:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:24:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:24:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:24:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 19:24:43 --> CSRF token verified.
+DEBUG - 2026-08-18 19:24:43 --> CONTADOR FINAL: Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:24:43 --> INTENTOS ACTUALES: 0 de 3 permitidos
+DEBUG - 2026-08-18 19:24:43 --> CONTADOR FINAL: Intentos para admin desde ::1: 1 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:24:43 --> NUEVOS INTENTOS: 1, Restantes: 2
+DEBUG - 2026-08-18 19:24:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:24:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 19:24:46 --> CSRF token verified.
+DEBUG - 2026-08-18 19:24:46 --> CONTADOR FINAL: Intentos para admin desde ::1: 1 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:24:46 --> INTENTOS ACTUALES: 1 de 3 permitidos
+DEBUG - 2026-08-18 19:24:46 --> CONTADOR FINAL: Intentos para admin desde ::1: 2 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:24:46 --> NUEVOS INTENTOS: 2, Restantes: 1
+DEBUG - 2026-08-18 19:24:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:24:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 19:24:50 --> CSRF token verified.
+DEBUG - 2026-08-18 19:24:50 --> CONTADOR FINAL: Intentos para admin desde ::1: 2 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:24:50 --> INTENTOS ACTUALES: 2 de 3 permitidos
+DEBUG - 2026-08-18 19:24:50 --> CONTADOR FINAL: Intentos para admin desde ::1: 3 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:24:50 --> NUEVOS INTENTOS: 3, Restantes: 0
+DEBUG - 2026-08-18 19:24:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:24:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 19:24:53 --> CSRF token verified.
+DEBUG - 2026-08-18 19:24:53 --> CONTADOR FINAL: Intentos para admin desde ::1: 3 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:24:53 --> INTENTOS ACTUALES: 3 de 3 permitidos
+DEBUG - 2026-08-18 19:24:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:24:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 19:25:01 --> CSRF token verified.
+DEBUG - 2026-08-18 19:25:01 --> CONTADOR FINAL: Intentos para admin desde ::1: 3 en los últimos 10 minutos
+DEBUG - 2026-08-18 19:25:01 --> INTENTOS ACTUALES: 3 de 3 permitidos
+DEBUG - 2026-08-18 19:25:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 19:25:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-08-18 20:24:43 --> CodeIgniter\Security\Exceptions\SecurityException: The action you requested is not allowed.
+[Method: POST, Route: auth/procesar-login]
+in SYSTEMPATH\Security\Security.php on line 258.
+ 1 SYSTEMPATH\Security\Security.php(258): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH\Filters\CSRF.php(52): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+ 3 SYSTEMPATH\Filters\Filters.php(241): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 4 SYSTEMPATH\Filters\Filters.php(221): CodeIgniter\Filters\Filters->runBefore([...])
+ 5 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\Filters\Filters->run('auth/procesar-login', 'before')
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-18 20:24:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 20:25:00 --> CSRF token verified.
+DEBUG - 2026-08-18 20:25:00 --> CONTADOR FINAL: Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 20:25:00 --> INTENTOS ACTUALES: 0 de 3 permitidos
+DEBUG - 2026-08-18 20:25:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 20:25:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 20:25:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 20:25:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 20:25:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 20:25:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-08-18 20:25:11 --> CSRF token verified.
+DEBUG - 2026-08-18 20:25:11 --> CONTADOR FINAL: Intentos para admin desde ::1: 0 en los últimos 10 minutos
+DEBUG - 2026-08-18 20:25:11 --> INTENTOS ACTUALES: 0 de 3 permitidos
+DEBUG - 2026-08-18 20:25:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 20:25:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 20:25:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 21:41:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 21:41:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 21:41:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 21:41:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 21:42:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 21:42:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-18 21:42:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
