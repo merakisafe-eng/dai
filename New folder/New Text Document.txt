@@ -1,0 +1,14 @@
+Msg 28102, Level 16, State 1, Line 2
+Batch execution is terminated because of debugger request.
+Msg 3271, Level 16, State 1, Line 2
+A nonrecoverable I/O error occurred on file "E:\Respaldo_BD_7_2026\AD.bak:" 112(There is not enough space on the disk.).
+Msg 3013, Level 16, State 1, Line 2
+BACKUP DATABASE is terminating abnormally.
+Query was cancelled by user.
+
+BACKUP DATABASE AD
+TO DISK = 'E:\Respaldo_BD_7_2026\AD.bak'
+WITH INIT;
+
+
+SELECT is_broker_enabled FROM sys.databases WHERE name = 'AD';

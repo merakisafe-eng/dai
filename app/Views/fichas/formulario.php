@@ -517,7 +517,7 @@ $content .= '
 
  ?> 
 <script>
-// ✅ Mostrar/ocultar sub-campos según selección
+// Mostrar/ocultar sub-campos según selección
 function toggleDetalle(numReq) {
     var radioSi = document.querySelector('input[name="req_' + numReq + '_cumple"][value="1"]');
     var detalle = document.getElementById('detalle_req_' + numReq);
@@ -531,7 +531,7 @@ function toggleDetalle(numReq) {
     }
 }
 
-// ✅ Contadores de caracteres
+// Contadores de caracteres
 function contarDetalle() {
     var texto = document.getElementById('detalle_denuncia').value;
     document.getElementById('contador_detalle').textContent = texto.length;
@@ -547,7 +547,7 @@ function contarConclusion() {
     document.getElementById('contador_conclusion').textContent = texto.length;
 }
 
-// ✅ Completar ficha (valida antes de enviar)
+// Completar ficha (valida antes de enviar)
 function completarFicha() {
     if (!confirm('¿Está seguro de completar la ficha? Una vez completada no se podrá editar sin permiso.')) {
         return;
@@ -558,7 +558,7 @@ function completarFicha() {
     form.submit();
 }
 
-// ✅ Al cargar la página, aplicar estado inicial
+// Al cargar la página, aplicar estado inicial
 document.addEventListener('DOMContentLoaded', function() {
     toggleDetalle(1);
     toggleDetalle(6);
@@ -568,7 +568,7 @@ document.addEventListener('DOMContentLoaded', function() {
     contarAnalisis();
     contarConclusion();
     
-    // ✅ Autocompletar servidor
+    // Autocompletar servidor
     var buscarServidor = document.getElementById('buscar_servidor');
     if (buscarServidor) {
         buscarServidor.addEventListener('input', function() {
@@ -609,7 +609,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-// ✅ Llenar campos del servidor
+// Llenar campos del servidor
 function llenarServidor(servidor) {
     document.getElementById('req_1_nombre_servidor').value = servidor.nombre || '';
     document.getElementById('req_1_cargo').value = servidor.cargo || '';

@@ -1,0 +1,55 @@
+Genera formulario "Formulario de Denuncias Administrativas" con los siguientes campos y reglas de negocio:
+
+1. Identificación:
+   - Campo [No. Denuncia]: generado automáticamente en formato DADM-AÑO-XXXX, secuencial.no se puede repetir
+   - Campo [Canal de Ingreso]: selector con opciones Virtual, Presencial, Telefónico.
+   - Campo [Notificación]: lista dependiente del canal elegido:
+     - Virtual → Portal Web, SRI Móvil, Quipux, Correo, Buzón, Correo JDAI.
+     - Presencial → Centros de atención.
+     - Telefónico → CAT.
+
+2. Registro inicial:
+   - Campo [No. Trámite / Memorando]: texto libre. (siempre y cuando se seleccione quipux y centro de atencion)
+   - Campo [Fecha Denuncia / Trámite]: selector de fecha obligatorio.
+   - Campo [Texto principal de la denuncia]: área de texto.
+
+3. Validación de claridad:
+   - Campo [Denuncia clara y concisa?]: radio Sí/No.
+     - Si Sí → marcar automáticamente [Cumple requisitos] = Sí.
+     - Si No → habilitar bloque [Gestión realizada].
+
+4. Gestión de información faltante:
+   - Campo [Gestión realizada]: radio Es necesario / No es necesario.
+     - Si Es necesario → habilitar:
+       - [Información a completar] (texto).
+       - [Fecha fin completar evidencia] = Fecha denuncia + 10 días.
+       - [Subir evidencia] (máx. 3 archivos, 2 MB).
+       - Campo [Información completada?] Sí/No.
+         - Si No → marcar campao [No es admisible].
+     - Si No es necesario → continuar flujo.
+
+5. Evaluación de requisitos:
+   - Campo [Cumple requisitos?]: radio Sí/No.
+     - Si No → habilitar [No es admisible] (texto motivo) + [Subir evidencia].
+     - Si Sí → marcar [Admisible] = Sí.
+
+6. Fechas de control:
+   - Campo [Fecha Ingreso CIN].
+   - Campos derivados fecha ingreso CIN [AÑO], [MES], [DÍA].
+   - Campo [Fecha máxima atención] = Fecha ingreso + 20 días laborables. autmatico no se modifica
+   - Campo [Fecha real de atención].
+   - Campo [Días de atención] = calculado automáticamente. de [Fecha máxima atención] y [Fecha real de atención].
+
+7. Cierre:
+   - Campo [Admisible]: automático (Sí/No).
+   - Botones de acción: Guardar / Cancelar.
+
+Extras:
+- Incluir un área de LOG al pie del formulario que registre cada acción (usuario, fecha/hora, campo afectado, valor ingresado).
+- Validaciones en servidor y cliente (CI4 Validation + JS).
+- Diseño limpio, con secciones separadas y campos condicionales que aparecen dinámicamente según selección.
+Debe tener un estado que se calcula automatico: Abierta(cuando se crea la denuncia), Asiganado, (cuando se le asigana a un investigado igual confecha), finalizado( cuando se finaliza la investigacion con fecha de notificacion ), y que se maneje un workflow de esto ahi que djaer para los otros estado asiganacion y finalizacion son oros moculos
+
+usa form_open(), form_input(), form_dropdown(), form_upload() para renderizar los campos.
+ gestiona la tabla denuncias y la tabla denuncia_log para trazabilidad.
+ asegura que solo usuarios autenticados con login + 2FA accedan al formulario.

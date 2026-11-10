@@ -1,0 +1,112 @@
+RESTORE DATABASE SEM5_ComputerStatus
+FROM DISK = 'E:\Migracion\BD\AD.bak'
+WITH MOVE 'AD' TO 'C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA\AD.mdf',
+     MOVE 'AD_log' TO 'C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA\AD_log.ldf',
+     REPLACE, STATS = 10;
+
+
+//Para ver estructura de la bd
+
+RESTORE FILELISTONLY
+FROM DISK = 'E:\Migracion\BD\SEM5_ComputerStatus.bak'
+
+==================================================================================================================
+1. Verificación del respaldo
+sql
+RESTORE VERIFYONLY 
+FROM DISK = 'C:\Respaldos\TuBaseDeDatos_Full.bak';
+Confirma que el archivo de respaldo no está dañado.
+
+2. Integridad de la base
+sql
+DBCC CHECKDB ('TuBaseDeDatos_Test') WITH NO_INFOMSGS, ALL_ERRORMSGS;
+Revisa corrupción en páginas, índices y estructuras internas.
+
+3. Estructura de objetos
+Listar tablas:
+
+sql
+SELECT name AS Tabla FROM sys.tables;
+Listar columnas:
+
+sql
+SELECT TABLE_NAME, COLUMN_NAME, DATA_TYPE 
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_SCHEMA = 'dbo';
+Listar índices:
+
+sql
+SELECT OBJECT_NAME(object_id) AS Tabla, name AS Indice, type_desc
+FROM sys.indexes
+WHERE is_hypothetical = 0 AND name IS NOT NULL;
+4. Tamaño y archivos físicos
+sql
+SELECT name AS Archivo, size * 8 / 1024 AS TamañoMB, physical_name
+FROM sys.master_files
+WHERE database_id = DB_ID('TuBaseDeDatos_Test');
+Verifica si el incremento de MB está en el .mdf o .ldf.
+
+5. Estadísticas y consistencia
+sql
+EXEC sp_updatestats;
+Actualiza estadísticas para optimizar consultas en la nueva versión.
+
+6. Configuración de compatibilidad
+sql
+SELECT name, compatibility_level 
+FROM sys.databases
+WHERE name = 'TuBaseDeDatos_Test';
+Ajusta si es necesario:
+
+sql
+ALTER DATABASE [TuBaseDeDatos_Test] SET COMPATIBILITY_LEVEL = 150; -- SQL Server 2019
+
+==============================================================================================================
+? Pasos para mover bases de datos a otro disco
+1. Verifica las rutas actuales
+sql
+SELECT name AS Archivo, physical_name
+FROM sys.master_files
+WHERE database_id = DB_ID('TuBaseDeDatos');
+Esto te muestra dónde están los archivos en C:.
+
+2. Detén la base de datos
+sql
+ALTER DATABASE [TuBaseDeDatos] SET OFFLINE WITH ROLLBACK IMMEDIATE;
+3. Copia los archivos al disco E:
+Copia manualmente los archivos .mdf (datos) y .ldf (log) desde C:\ hacia E:\SQLData\ (o la carpeta que definas).
+
+Asegúrate de que el servicio de SQL Server tenga permisos de lectura/escritura en esa carpeta.
+
+4. Reasigna las rutas en SQL Server
+sql
+ALTER DATABASE [TuBaseDeDatos]
+MODIFY FILE (NAME = TuBaseDeDatos_Data, FILENAME = 'E:\SQLData\TuBaseDeDatos.mdf');
+
+ALTER DATABASE [TuBaseDeDatos]
+MODIFY FILE (NAME = TuBaseDeDatos_Log, FILENAME = 'E:\SQLData\TuBaseDeDatos.ldf');
+5. Pon la base en línea
+sql
+ALTER DATABASE [TuBaseDeDatos] SET ONLINE;
+6. Verifica
+sql
+SELECT name AS Archivo, physical_name
+FROM sys.master_files
+WHERE database_id = DB_ID('TuBaseDeDatos');
+Debe mostrar las nuevas rutas en E:.
+
+?? Notas importantes:
+
+Haz esto en horario controlado, porque la base quedará fuera de línea mientras mueves los archivos.
+
+Si tienes varias bases, repite el proceso para cada una.
+
+Otra opción es restaurar directamente en E: usando WITH MOVE en el RESTORE DATABASE, así evitas llenar C:.
+
+?? Te recomiendo que para futuras restauraciones uses siempre:
+
+sql
+RESTORE DATABASE [TuBaseDeDatos]
+FROM DISK = 'C:\Respaldos\TuBaseDeDatos_Full.bak'
+WITH MOVE 'TuBaseDeDatos_Data' TO 'E:\SQLData\TuBaseDeDatos.mdf',
+     MOVE 'TuBaseDeDatos_Log' TO 'E:\SQLData\TuBaseDeDatos.ldf';

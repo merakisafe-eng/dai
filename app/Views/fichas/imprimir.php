@@ -133,12 +133,12 @@
 </head>
 <body>
 
-<!-- ✅ MARCA DE AGUA -->
+<!-- MARCA DE AGUA -->
 <?php if ($marca_agua_activa && !empty($marca_agua)): ?>
 <div class="marca-agua"><?= esc($marca_agua) ?></div>
 <?php endif; ?>
 
-<!-- ✅ HEADER REPETITIVO -->
+<!-- HEADER REPETITIVO -->
 <header class="pdf-header">
     <?php if (!empty($logo_header_base64)): ?>
         <div style="text-align: left;">
@@ -155,7 +155,7 @@
     </div>
 </header>
 
-<!-- ✅ FOOTER REPETITIVO -->
+<!--  FOOTER REPETITIVO -->
 <footer class="pdf-footer">
     <?php if (!empty($logo_footer_base64)): ?>
         <img src="<?= $logo_footer_base64 ?>" alt="Logo Footer" style="max-height: 50px; max-width: 100%;">
@@ -163,7 +163,7 @@
 
 </footer>
 
-<!-- ✅ CONTENIDO -->
+<!--  CONTENIDO -->
 <div class="header">
     <h1>INFORME DE ADMISIBILIDAD DENUNCIA ADMINISTRATIVA</h1>
     <p style="font-size: 12px;"><strong><?= $denuncia['no_denuncia'] ?></strong></p>
