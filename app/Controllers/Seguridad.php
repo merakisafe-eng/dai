@@ -10,7 +10,7 @@ class Seguridad extends BaseController
         // Cargar helpers
         helper('security');
         
-        echo "<h2>🔒 Pruebas de Seguridad</h2>";
+        echo "<h2> Pruebas de Seguridad</h2>";
         
         echo "<h3>1. CSRF Protection</h3>";
         echo "Token CSRF: " . csrf_hash() . "<br>";
@@ -29,9 +29,9 @@ class Seguridad extends BaseController
         $db = \Config\Database::connect();
         try {
             $db->initialize();
-            echo "✅ Conexión exitosa";
+            echo " Conexión exitosa";
         } catch (\Exception $e) {
-            echo "❌ Error: " . $e->getMessage();
+            echo " Error: " . $e->getMessage();
         }
         
         echo "<h3>5. XSS Protection</h3>";
@@ -45,7 +45,7 @@ class Seguridad extends BaseController
         echo "<br>Email inválido: " . ($validation->run(['email' => 'invalido']) ? '✅ Si' : '❌ No');
         
         echo "<hr>";
-        echo "<h2 style='color:green;'>✅ Todas las medidas de seguridad activas</h2>";
+        echo "<h2 style='color:green;'> Todas las medidas de seguridad activas</h2>";
         
         echo "<br><a href='" . base_url('auth/login') . "' class='btn btn-primary'>Login</a> ";
         echo "<a href='" . base_url('dashboard') . "' class='btn btn-success'>Dashboard</a>";

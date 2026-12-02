@@ -97,9 +97,9 @@ public function procesarLogin()
         );
         
         if ($intentosRestantes > 0) {
-            $mensaje = "❌ Credenciales incorrectas. Te quedan <strong>$intentosRestantes</strong> intentos.";
+            $mensaje = "Credenciales incorrectas. Te quedan <strong>$intentosRestantes</strong> intentos.";
         } else {
-            $mensaje = "🚫 Bloqueado por <strong>$minutosBloqueo</strong> minutos.";
+            $mensaje = "Bloqueado por <strong>$minutosBloqueo</strong> minutos.";
         }
         
         return redirect()->back()->with('error', $mensaje);

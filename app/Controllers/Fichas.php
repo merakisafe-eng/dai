@@ -520,7 +520,7 @@ $data = [
 
         $denuncia = $this->denunciaModel->getDenuncia($ficha['denuncia_id']);
         
-        // ✅ Cargar configuración del PDF
+        //  Cargar configuración del PDF
         $configModel = new \App\Models\ConfiguracionModel();
         $pdfConfig = [
             'logo_header' => $configModel->getValor('pdf_logo_header', ''),
@@ -533,7 +533,7 @@ $data = [
             'marca_agua_activa' => $configModel->getValor('pdf_marca_agua_activa', 1)
         ];
         
-        // ✅ Marca de agua específica de la ficha (o la default)
+        //  Marca de agua específica de la ficha (o la default)
         $marcaAgua = !empty($ficha['marca_agua_texto']) ? $ficha['marca_agua_texto'] : $pdfConfig['marca_agua_default'];
         $marcaAguaActiva = isset($ficha['marca_agua_activa']) ? $ficha['marca_agua_activa'] : $pdfConfig['marca_agua_activa'];
 
@@ -561,16 +561,16 @@ $data = [
         $dompdf->loadHtml($html);
         $dompdf->setPaper('A4', 'portrait');
         
-        // ✅ Configurar opciones
+        //  Configurar opciones
         $dompdf->getOptions()->setIsRemoteEnabled(true);
         $dompdf->getOptions()->setIsHtml5ParserEnabled(true);
         
         $dompdf->render();
-        // ✅ Obtener el canvas
+        // Obtener el canvas
         $canvas = $dompdf->getCanvas();
         $totalPaginas = $canvas->get_page_count();
 
-        // ✅ Agregar número de página
+        //  Agregar número de página
         $canvas->page_text(500, 800, "Página {PAGE_NUM} de {PAGE_COUNT}", null, 9, [0,0,0]);
         // Marcar como descargada
         $this->fichaModel->marcarDescargada($ficha_id);

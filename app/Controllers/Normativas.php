@@ -80,7 +80,7 @@ public function guardar()
         'activo' => 1
     ];
 
-    // ✅ USAR QUERY BUILDER DIRECTO
+    //  USAR QUERY BUILDER DIRECTO
     $id = $db->table('fichas_normativas')->insert($data);
     $insertID = $db->insertID();
 
@@ -140,7 +140,7 @@ public function guardar()
         'activo' => $this->request->getPost('activo') ?? 0
     ];
 
-    // ✅ USAR QUERY BUILDER DIRECTO
+    //  USAR QUERY BUILDER DIRECTO
     $db->table('fichas_normativas')
        ->where('id', $id)
        ->update($data);

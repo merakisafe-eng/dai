@@ -19,7 +19,7 @@ class SesionActivaModel extends Model
 
 public function registrarSesion($usuario_id, $session_id, $ip, $user_agent)
 {
-    // ✅ SI SESSION_ID ESTÁ VACÍO, GENERAR UNO
+    //  SI SESSION_ID ESTÁ VACÍO, GENERAR UNO
     if (empty($session_id)) {
         $session_id = md5(uniqid() . $usuario_id . time());
     }

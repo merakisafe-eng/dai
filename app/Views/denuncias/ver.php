@@ -171,7 +171,7 @@ $content = '
 
    <!-- Columna lateral: Acciones -->
 <div class="col-md-4">
-    <!-- ✅ FICHA DE ADMISIBILIDAD -->
+    <!-- FICHA DE ADMISIBILIDAD -->
     <div class="card card-shadow mb-3">
         <div class="card-header bg-white">
             <h5 class="mb-0"><i class="bi bi-clipboard-check"></i> Ficha de Admisibilidad</h5>

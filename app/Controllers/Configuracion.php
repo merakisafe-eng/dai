@@ -64,7 +64,7 @@ public function actualizar()
         }
     }
 
-    // ✅ Procesar logos
+    //  Procesar logos
     $archivos = $this->request->getFiles();
     
     if (!empty($archivos['pdf_logo_header']) && $archivos['pdf_logo_header']->isValid()) {
@@ -75,7 +75,7 @@ public function actualizar()
         $this->configModel->guardarArchivoConfig('pdf_logo_footer', $archivos['pdf_logo_footer']);
     }
 
-    // ✅ Procesar checkboxes (que no vienen si están desmarcados)
+    //  Procesar checkboxes (que no vienen si están desmarcados)
     $checkboxes = ['password_require_uppercase', 'password_require_lowercase', 
                    'password_require_number', 'password_require_special', 
                    '2fa_obligatorio', 'pdf_mostrar_numero_pagina', 'pdf_marca_agua_activa'];
